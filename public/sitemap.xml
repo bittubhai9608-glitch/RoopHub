@@ -1,8 +1,45 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-<url>
-<loc>https://roophub.in/</loc>
-</url>
+    <url>
+        <loc>https://roophub.in/</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/AboutUs.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/Contact.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/Terms.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/PrivacyPolicy.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/Disclaimer.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/FAQ.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/ReturnPolicy.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/AffiliateDisclosure.html</loc>
+    </url>
+
+    <url>
+        <loc>https://roophub.in/Footer/ImportantInformation.html</loc>
+    </url>
 
 </urlset>
